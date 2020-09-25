@@ -1,6 +1,6 @@
-# Building Grin
+## Building Grin
 
-## Could you `ldd` the binary?
+### Could you `ldd` the binary?
 ```javascript
 linux-vdso.so.1 (0xbee46000)
 /usr/lib/arm-linux-gnueabihf/libarmmem-${PLATFORM}.so => /usr/lib/arm-linux-gnueabihf/libarmmem-v7l.so (0xb6480000)
