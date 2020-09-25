@@ -1,3 +1,10 @@
+## General
+
+### Cost?
+* RPI4 - aprox. 90€
+* 3.5" Display (Waveshare clone) + FAN + Case - aprox 30€
+* Setup GRIN-OS - *priceless!*
+
 ## Building Grin
 
 ### Could you `ldd` the binary?
