@@ -1,1 +1,1 @@
-Welcome to the Pi-Grin wiki!
+Welcome to the Grin-Pi wiki!
