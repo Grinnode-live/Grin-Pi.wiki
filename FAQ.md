@@ -21,3 +21,12 @@ libc.so.6 => /lib/arm-linux-gnueabihf/libc.so.6 (0xb6243000)
 /lib/ld-linux-armhf.so.3 (0xb6eed000)
 libm.so.6 => /lib/arm-linux-gnueabihf/libm.so.6 (0xb61c1000)
 ```
+
+## Running Grin
+
+### I'm getting this error on a Raspberry Pi 4 2GB RAM.
+```
+TxHashSetErr: Could not sync pmmr to disk: Os { code: 12, kind: Other, message: "Cannot allocate memory" } }
+```
+
+Try upgrading your Pi to 64-bit.
